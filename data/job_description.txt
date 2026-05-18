@@ -1,0 +1,29 @@
+We are hiring a Python Developer and Data Science candidate.
+
+Required Skills:
+Python
+SQL
+Machine Learning
+Data Analysis
+Pandas
+NumPy
+Scikit-learn
+Git
+Software Development
+Artificial Intelligence
+Data Structures
+Algorithms
+
+Preferred Skills:
+Deep Learning
+TensorFlow
+Flask
+Power BI
+Natural Language Processing
+Cloud Computing
+
+Experience:
+1+ years preferred
+
+Education:
+Bachelor's degree in Computer Science, Engineering, IT, or related field.
